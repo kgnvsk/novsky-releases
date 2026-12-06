@@ -1,11 +1,11 @@
 {
-  "version": "0.1.244",
-  "notes": "Novsky 0.1.244\n\n- «Підключення» приймають новий `speak` кита агентів. У новому киті голосова відповідь бота закриває повідомлення людини так само, як текстова, і бот більше не дописує після голосового «Ответил голосовым выше». Без цього випуску агент, оновлений до такого кита, показав би в «Підключеннях» «Спочатку онови інструменти агента». Агенти на попередньому киті лишаються готовими.\n\nWindows: з 0.1.214 оновлення йде кнопкою «Оновити». Якщо стоїть 0.1.213 або старіша, один раз встанови 0.1.244 інсталятором: https://github.com/kgnvsk/novsky-releases/releases/download/pilot-windows-v0.1.244/Novsky-0.1.244-windows-x64-setup.exe\n\nКит агентів цей випуск не оновлює.\n",
-  "pub_date": "2026-12-06T04:12:07.473Z",
+  "version": "0.1.245",
+  "notes": "Novsky 0.1.245\n\n- Встановлення більше не вчить агента на Claude Code відсилати людей до адміністратора. Блок «Installation contacts», який Novsky дописує агенту під час встановлення, тепер каже: нікого не відправляти до адміністратора, NooLogic чи оператора — ні по ключі й налаштування, ні при збої; якщо щось не працює і агент не може полагодити сам, він прямо каже власнику, що не працює і що ще працює. Досі встановлення записувало агенту речення «називай адміністратора, коли збій потребує роботи на самому сервері», і при збоях агент відсилав клієнта до того, хто його ставив.\n- Уже встановлені агенти отримують нове формулювання з оновленням кита: кит сам замінює старе речення. Агенти на Codex зберігають попереднє формулювання.\n\nWindows: з 0.1.214 оновлення йде кнопкою «Оновити». Якщо стоїть 0.1.213 або старіша, один раз встанови 0.1.245 інсталятором: https://github.com/kgnvsk/novsky-releases/releases/download/pilot-windows-v0.1.245/Novsky-0.1.245-windows-x64-setup.exe\n\nКит агентів цей випуск не оновлює.\n",
+  "pub_date": "2026-12-06T10:37:57.028Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/kgnvsk/novsky-releases/releases/download/pilot-windows-v0.1.244/Novsky-0.1.244-windows-x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVST2ViMCtpZXdScnA2SjNuS0MzNVZLZ1NjOFpXdVMySk8wdnVlcnpnT3hoVUhiWUIyOG5PMGJBeXNzdU1wcTRrT3FEM0lSVHNRaU9HNWRsQ01aWXpIOGRON0daRU9kVXdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTMwMjk4CWZpbGU6Tm92c2t5LTAuMS4yNDQtd2luZG93cy14NjQtc2V0dXAuZXhlCjVTRWVxdnhRa2l3RGNMYUpQb1hYOXkzRTR1TGNFajgzcWJWSGdrOGFnWmQzRWg5V2ZNU1JVTmFoRHcwT1JCdFFIeTN1Zm5EMVc3MGJnL3VVQUJKd0NRPT0K"
+      "url": "https://github.com/kgnvsk/novsky-releases/releases/download/pilot-windows-v0.1.245/Novsky-0.1.245-windows-x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVST2ViMCtpZXdScmdIVGJPQXprL09iYzVMQVpaaFl0blJDZjNzZk9SYi85YjBSd2MvUVZuWExaUHdxVU9KWkJac3ludnVKOGEwMWo3SlFaL3RKU1B5aDR4K3YwS1hFYXdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTUzNDA2CWZpbGU6Tm92c2t5LTAuMS4yNDUtd2luZG93cy14NjQtc2V0dXAuZXhlCktWVFgvUWs1ZGF6L042eFp6RmpETWViWTZmTG1CSDBPS0kvbjljZTVSS21VRUtIaGZQS3hkM2NzdUV6R2RFbndDT1k2ZHFseVR5dHVMeXRWcXorWUFBPT0K"
     }
   }
 }
