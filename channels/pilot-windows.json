@@ -1,11 +1,11 @@
 {
-  "version": "0.1.246",
-  "notes": "Novsky 0.1.246\n\n- Ключ активації, скопійований із повідомлення з пробілами чи переносом рядка всередині, тепер приймається. Novsky сам прибирає з ключа пробіли, нерозривні пробіли, переноси рядків і невидимі символи: у полі візарда, у запиті на встановлення (зокрема коли агента ставить Claude Code оператора) і перед перевіркою та активацією в магазині. Повтор установки з раніше збереженим ключем теж іде з чистим ключем. Досі такий ключ (наприклад, «PRO-   …» із закріпленого повідомлення) відхилявся з підказкою «Ключ виглядає як MKT-…_…», і людина думала, що ключ має починатися з MKT-.\n- Підказка про вигляд ключа тепер називає обидва види: MKT-…_… і PRO-…_…. Порожнє поле ключа у візарді показує зразок PRO-…_…: новий агент ставиться ключем Premium.\n\nWindows: з 0.1.214 оновлення йде кнопкою «Оновити». Якщо стоїть 0.1.213 або старіша, один раз встанови 0.1.246 інсталятором: https://github.com/kgnvsk/novsky-releases/releases/download/pilot-windows-v0.1.246/Novsky-0.1.246-windows-x64-setup.exe\n\nКит агентів цей випуск не оновлює.\n",
-  "pub_date": "2026-12-06T20:49:06.535Z",
+  "version": "0.1.247",
+  "notes": "Novsky 0.1.247\n\n- Вхід у ChatGPT/Codex (зображення) під час встановлення агента: якщо натиснути «Я підтвердив код», коли вхід у ChatGPT ще не завершено (наприклад, випадково), Novsky приблизно за хвилину знову показує той самий код із приміткою «ChatGPT ще не підтвердив вхід». Можна ввести код і натиснути ще раз, узяти новий код або пропустити етап. Досі після такого натискання Novsky вісім хвилин перевіряв вхід без коду на екрані й без способу повернутися, а потім зупиняв етап. Якщо код за цей час перестав діяти, Novsky сам показує новий.\n- Підказка на цьому екрані називає кнопку так, як вона підписана: «Я підтвердив код».\n\nWindows: з 0.1.214 оновлення йде кнопкою «Оновити». Якщо стоїть 0.1.213 або старіша, один раз встанови 0.1.247 інсталятором: https://github.com/kgnvsk/novsky-releases/releases/download/pilot-windows-v0.1.247/Novsky-0.1.247-windows-x64-setup.exe\n\nКит агентів цей випуск не оновлює.\n",
+  "pub_date": "2026-12-07T15:45:03.121Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/kgnvsk/novsky-releases/releases/download/pilot-windows-v0.1.246/Novsky-0.1.246-windows-x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVST2ViMCtpZXdScnM1Um55aHJHdktQN3F5UGp0UVF4UHhaQlYycUFVa2t3SmY4Z1Jyd1NJVXllUC9FNTgrZlJXRXNCa1FRWXQ4d0kzcld6ZzNSSlpJTDJQMjFqVjA3eEFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTkwMTExCWZpbGU6Tm92c2t5LTAuMS4yNDYtd2luZG93cy14NjQtc2V0dXAuZXhlCkduVittR1J4Qi82ZDcxMUg5WDU1QVVRNmV2dldNa1c0YUpmUUlQYUNOTGMzQk1RY1lvcUR1aXMyQjlCaXpXSVlrdGYzUHZYN29XKzEwNUVwclhmMEJ3PT0K"
+      "url": "https://github.com/kgnvsk/novsky-releases/releases/download/pilot-windows-v0.1.247/Novsky-0.1.247-windows-x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVST2ViMCtpZXdScmljNGlML0ltWWxrQ1JwdnU4ZXdoTHg0RkxzUWJ4eTdDTWFiM09US3BPcU1mSG15WHdwaXd6V2ozREtXUW14TWk2SzZMWWtlZkU3S3FXbnJFcm0rbWdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjU4MjY4CWZpbGU6Tm92c2t5LTAuMS4yNDctd2luZG93cy14NjQtc2V0dXAuZXhlCmhpclZ3SGRhRDFpeG1OdVF4OG93SEd3QS9BWVRod1doSVFsOU1xOTVMU1JBMlkzWWZZd0o1dk5DU1NYZ1hJU2FCUXJ6NGxiUXovVzEwMEtndUtmbkR3PT0K"
     }
   }
 }
