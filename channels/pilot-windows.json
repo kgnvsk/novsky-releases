@@ -1,11 +1,11 @@
 {
-  "version": "0.1.248",
-  "notes": "Novsky 0.1.248\n\n- Під час встановлення агент на Claude Code більше не називає власникові Novsky: тестове повідомлення з кнопки перевірки приходить як «Тест 14:05: я на звʼязку.», а попередження про ключ Recall.ai, знайдений у налаштуваннях бота іншого власника, починається одразу з суті. Перший запис в історії нотаток агента (її бачить і резервна копія власника) підписаний «Agent». Агенти на Codex поки без змін.\n\nWindows: з 0.1.214 оновлення йде кнопкою «Оновити». Якщо стоїть 0.1.213 або старіша, один раз встанови 0.1.248 інсталятором: https://github.com/kgnvsk/novsky-releases/releases/download/pilot-windows-v0.1.248/Novsky-0.1.248-windows-x64-setup.exe\n\nКит агентів цей випуск не оновлює: агенти отримують свою частину цієї зміни оновленням кита.\n",
-  "pub_date": "2026-12-08T13:24:47.498Z",
+  "version": "0.1.249",
+  "notes": "Novsky 0.1.249\n\n- Майстер встановлення: перемикач «Встановлюю для іншої людини» для агента Claude Premium на сервері тепер каже, як є: ти станеш суперадміном агента в режимі компанії, тобі доступне все, крім особистого листування власника з ботом. Для інших агентів лишається доступ адміністратора.\n- Етап «Корпоративні сесії» пише в журнал встановлення, якщо кит не зробив тебе суперадміном, і чому. Агент при цьому працює, а повтор етапу цього не змінить.\n- Картка «Модулі» більше не обіцяє, що агент ставить лише відмічене: кит сам ставить агентові всі модулі, відмітки лише записують, що купив клієнт.\n\nWindows: з 0.1.214 оновлення йде кнопкою «Оновити». Якщо стоїть 0.1.213 або старіша, один раз встанови 0.1.249 інсталятором: https://github.com/kgnvsk/novsky-releases/releases/download/pilot-windows-v0.1.249/Novsky-0.1.249-windows-x64-setup.exe\n\nКит агентів цей випуск не оновлює.\n",
+  "pub_date": "2026-12-10T08:03:06.644Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/kgnvsk/novsky-releases/releases/download/pilot-windows-v0.1.248/Novsky-0.1.248-windows-x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVST2ViMCtpZXdScmhhZlM2VUUyV1VUMXFVNmJVbUQ4azlFWHlwS1l0Q3p4MzR1QXdRMktFUUVzNS9OQzNsUnhBOHBEdmdZMlV0akxtc0dEMGduQ3FTQ3k4TWxkR2gzT1FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzM2MjUyCWZpbGU6Tm92c2t5LTAuMS4yNDgtd2luZG93cy14NjQtc2V0dXAuZXhlCjBBc0xjcGVVQlpmRWtFQzAxZEZuWUwzdnNQUjVoL0o1a0d0MnFuVFM1Q2pCWWlkRk0wMGd3Qmwzc0t1S0owNFhhY1l2YXNBdG1xeFp6UmZBUHcyRkJBPT0K"
+      "url": "https://github.com/kgnvsk/novsky-releases/releases/download/pilot-windows-v0.1.249/Novsky-0.1.249-windows-x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVST2ViMCtpZXdScmlKcHljbm52dDVDSlQ1Z2tkR3MvU00vTThra1c1ZXg5cFVhVloyMmJZMEhTQTdkRDl0cEkrSEJFSTUzODhxd3U3SmU3d3FodU02ckhIWDJ2eXU2MWcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODg5NzExCWZpbGU6Tm92c2t5LTAuMS4yNDktd2luZG93cy14NjQtc2V0dXAuZXhlCkdSeUVXekVXcy9EWWl4bGVQanpHSGJTN1NCb3lCb3NTbG56dDlJUW9aTVNidC9IVkVQN1BNcGpxa0wyL0RUSVhEbjlaWWZMN1ArRjEvM2RkOS94Z0RRPT0K"
     }
   }
 }
