@@ -1,11 +1,11 @@
 {
-  "version": "0.1.250",
-  "notes": "Novsky 0.1.250\n\n- На сторінці Суперагента й у віджеті тепер статичний знак Novsky. Сфера з точок більше не навантажує відеокарту постійним перемальовуванням.\n- Значок Суперагента в меню більше не пульсує. Голосове керування та підказки стану збережено.\n",
-  "pub_date": "2026-12-13T23:23:04.933Z",
+  "version": "0.1.251",
+  "notes": "Novsky 0.1.251\n\n- На серверах агентів Claude Code з великою історією завдань Novsky витрачає менше процесорного часу та менше записує на диск.\n- Після важкої перевірки Novsky робить довшу паузу перед наступним оновленням списку завдань. Отримання повідомлень і робота агента тривають незалежно від цієї паузи.\n- Після видалення останнього основного агента Novsky вимикає службу збору активності, щоб вона не перезапускалася на порожньому сервері.\n",
+  "pub_date": "2026-12-15T09:38:07.896Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/kgnvsk/novsky-releases/releases/download/pilot-windows-v0.1.250/Novsky-0.1.250-windows-x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVST2ViMCtpZXdScnVHZ0JqZU5vNkNLNEJpQU5rR0M2eTBRazNzei9zMlk4dXJLeHJGUTRaM2lPd3hqdlRzZGVLZ1MwNXQ4OG9nd014YnJFeXl5R0paWDhWNjBtK1YrVndJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjA0MTU1CWZpbGU6Tm92c2t5LTAuMS4yNTAtd2luZG93cy14NjQtc2V0dXAuZXhlCnpWL2QveGFSdnNxUmNoNHV4a0l3cjJySXZlN2FvV2pibm1xaUFneGhBYkpGWjU3clhCM0xiZmRmbytZQUF6SjRPM1JnWkh3ZHJHZEJDQTlvTXNncEJnPT0K"
+      "url": "https://github.com/kgnvsk/novsky-releases/releases/download/pilot-windows-v0.1.251/Novsky-0.1.251-windows-x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVST2ViMCtpZXdScm1STXd3SXd1SllmWXZ3eG9hRVlVYW9CTHdlRXQwL3BnM0RKRmlPWFptRndzb3Q4S2pQRXZmMzdlOTNtMVVOYi9tTzFocElKQ0hTVWE4eHFqeldjMUFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzI3MzkzCWZpbGU6Tm92c2t5LTAuMS4yNTEtd2luZG93cy14NjQtc2V0dXAuZXhlCm9BbmtBTCsvVS9tR0tDeUdONitGa2lId1ZNSW5FNmJ6RzY5c2htUXFwN0ZRZGxYMkpENUZ2NUZMVm1XK2FnWnBBZENZWWdTRHFOTytld24xMThMTUNnPT0K"
     }
   }
 }
