@@ -1,11 +1,11 @@
 {
-  "version": "0.1.251",
-  "notes": "Novsky 0.1.251\n\n- На серверах агентів Claude Code з великою історією завдань Novsky витрачає менше процесорного часу та менше записує на диск.\n- Після важкої перевірки Novsky робить довшу паузу перед наступним оновленням списку завдань. Отримання повідомлень і робота агента тривають незалежно від цієї паузи.\n- Після видалення останнього основного агента Novsky вимикає службу збору активності, щоб вона не перезапускалася на порожньому сервері.\n",
-  "pub_date": "2026-12-15T09:38:07.896Z",
+  "version": "0.1.252",
+  "notes": "Виправили передавання доручень між агентами на Claude Code. Раніше після оновлення Claude Code підлеглий міг не отримати запитання, а керівник бачив помилку «Unsafe worker profile source». Змінювати зв’язки в оргструктурі не потрібно.\r\n",
+  "pub_date": "2026-12-16T13:50:06.557Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/kgnvsk/novsky-releases/releases/download/pilot-windows-v0.1.251/Novsky-0.1.251-windows-x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVST2ViMCtpZXdScm1STXd3SXd1SllmWXZ3eG9hRVlVYW9CTHdlRXQwL3BnM0RKRmlPWFptRndzb3Q4S2pQRXZmMzdlOTNtMVVOYi9tTzFocElKQ0hTVWE4eHFqeldjMUFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzI3MzkzCWZpbGU6Tm92c2t5LTAuMS4yNTEtd2luZG93cy14NjQtc2V0dXAuZXhlCm9BbmtBTCsvVS9tR0tDeUdONitGa2lId1ZNSW5FNmJ6RzY5c2htUXFwN0ZRZGxYMkpENUZ2NUZMVm1XK2FnWnBBZENZWWdTRHFOTytld24xMThMTUNnPT0K"
+      "url": "https://github.com/kgnvsk/novsky-releases/releases/download/pilot-windows-v0.1.252/Novsky-0.1.252-windows-x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVST2ViMCtpZXdScmx2Nnl4N3hsS2N1Qmg5RG0rSExpOFhDYzJMRVhUOFlCVXdDSVdMcHNjZUg3a2J2NUxpbGVtekM5UjEwMXZEWVFLNGgzNjlzL2UvR2VnamVxc2NmWUEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDI4OTAyCWZpbGU6Tm92c2t5LTAuMS4yNTItd2luZG93cy14NjQtc2V0dXAuZXhlClNWWCt0UlFZZzVrZ2NpQjhVZXRjK0w1dWFXelJUYUI4RElpc2ViUXJVMzJYV0NPaFYxTlBlMXVkRTh0OEtEdjZMMFZJbnE0N3N4U0dSNklWWjN2c0N3PT0K"
     }
   }
 }
