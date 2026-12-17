@@ -1,11 +1,11 @@
 {
-  "version": "0.1.252",
-  "notes": "Виправили передавання доручень між агентами на Claude Code. Раніше після оновлення Claude Code підлеглий міг не отримати запитання, а керівник бачив помилку «Unsafe worker profile source». Змінювати зв’язки в оргструктурі не потрібно.\r\n",
-  "pub_date": "2026-12-16T13:50:06.557Z",
+  "version": "0.1.253",
+  "notes": "Для активації Claude Premium та Individual потрібен ключ кита. Перевірка ліцензії більше не передає до магазину ані токен чи ID Telegram-бота, ані відбиток SSH-ключа сервера. Бота можна замінити без повторної покупки. Якщо стару установку не вдасться підтвердити автоматично, Novsky попросить ключ кита один раз до зупинки агента. Спочатку онови Novsky, потім кит.\r\n",
+  "pub_date": "2026-12-17T18:27:32.337Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/kgnvsk/novsky-releases/releases/download/pilot-windows-v0.1.252/Novsky-0.1.252-windows-x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVST2ViMCtpZXdScmx2Nnl4N3hsS2N1Qmg5RG0rSExpOFhDYzJMRVhUOFlCVXdDSVdMcHNjZUg3a2J2NUxpbGVtekM5UjEwMXZEWVFLNGgzNjlzL2UvR2VnamVxc2NmWUEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDI4OTAyCWZpbGU6Tm92c2t5LTAuMS4yNTItd2luZG93cy14NjQtc2V0dXAuZXhlClNWWCt0UlFZZzVrZ2NpQjhVZXRjK0w1dWFXelJUYUI4RElpc2ViUXJVMzJYV0NPaFYxTlBlMXVkRTh0OEtEdjZMMFZJbnE0N3N4U0dSNklWWjN2c0N3PT0K"
+      "url": "https://github.com/kgnvsk/novsky-releases/releases/download/pilot-windows-v0.1.253/Novsky-0.1.253-windows-x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVST2ViMCtpZXdScnNlc1d2Tzd5MmlSaEhZNGtFdy8rWmFzYTdYbktvZVN5WjhkbHdnRkIwUzRlbFkvSW53cUpyRFBwQS9lS01LaEg1TjhSRHJGMHI2TFVQK1FzMnlNandZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTMxOTc0CWZpbGU6Tm92c2t5LTAuMS4yNTMtd2luZG93cy14NjQtc2V0dXAuZXhlCjVJVFY3cWsrdGVmMHR5cTMrWm50d2MrNWhsWk9jU3JSQTg1c3pPNkVBcjZpN29ZZm8xa0U0RHFPUm1Qd0NmVkkxUlM1c0FTWGo2ZEJlbDAvRGJmd0JRPT0K"
     }
   }
 }
