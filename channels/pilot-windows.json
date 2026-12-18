@@ -1,11 +1,11 @@
 {
-  "version": "0.1.253",
-  "notes": "Для активації Claude Premium та Individual потрібен ключ кита. Перевірка ліцензії більше не передає до магазину ані токен чи ID Telegram-бота, ані відбиток SSH-ключа сервера. Бота можна замінити без повторної покупки. Якщо стару установку не вдасться підтвердити автоматично, Novsky попросить ключ кита один раз до зупинки агента. Спочатку онови Novsky, потім кит.\r\n",
-  "pub_date": "2026-12-17T18:27:32.337Z",
+  "version": "0.1.254",
+  "notes": "Під час перевірки ключа для Claude Novsky запитує в магазину лише дані про кит і доступні продукти. Попередні привʼязки до Telegram-бота чи сервера в цю відповідь більше не потрапляють. Для активації та оновлення Claude магазин не отримує токен або ID бота чи відбиток SSH-ключа. Якщо в тебе давня версія, спочатку онови Novsky, потім кит.",
+  "pub_date": "2026-12-18T02:33:01.800Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/kgnvsk/novsky-releases/releases/download/pilot-windows-v0.1.253/Novsky-0.1.253-windows-x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVST2ViMCtpZXdScnNlc1d2Tzd5MmlSaEhZNGtFdy8rWmFzYTdYbktvZVN5WjhkbHdnRkIwUzRlbFkvSW53cUpyRFBwQS9lS01LaEg1TjhSRHJGMHI2TFVQK1FzMnlNandZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTMxOTc0CWZpbGU6Tm92c2t5LTAuMS4yNTMtd2luZG93cy14NjQtc2V0dXAuZXhlCjVJVFY3cWsrdGVmMHR5cTMrWm50d2MrNWhsWk9jU3JSQTg1c3pPNkVBcjZpN29ZZm8xa0U0RHFPUm1Qd0NmVkkxUlM1c0FTWGo2ZEJlbDAvRGJmd0JRPT0K"
+      "url": "https://github.com/kgnvsk/novsky-releases/releases/download/pilot-windows-v0.1.254/Novsky-0.1.254-windows-x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVST2ViMCtpZXdScnA2dHVYMUlicUFwWWU2R0ljVzh4a0NVVFlUUkdQemxxR1YvT1lXUnh0bzdBbFlnMFlSZ25HM21pS28yTndtQVJuZEJ3ck1VTGlXMjRoUG9odWx6WVE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTYxMTE0CWZpbGU6Tm92c2t5LTAuMS4yNTQtd2luZG93cy14NjQtc2V0dXAuZXhlCjhNT09UaGZvbkpkeDlQaWVMYWxaWEJyNnpiM2ppeGVoMWhFU2ZTWG1XbkpNUW9ESHgxa3VjWmxDRmJrakZ0MHdIMG1wS0hWSDZRdW4zbzR6TGUyVERBPT0K"
     }
   }
 }
