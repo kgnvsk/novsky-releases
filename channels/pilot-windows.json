@@ -1,11 +1,11 @@
 {
-  "version": "0.1.256",
-  "notes": "Novsky 0.1.256 для Windows\n\nТепер агент Claude може перевірити пряме доручення свого керівника, якщо обидва агенти належать одному власнику. У квитанції видно час прийняття, запуску й завершення та відповідь виконавця. Довгі відповіді можна дочитати частинами.\n\nЗавершення роботи виконавця не гарантує, що він зміг виконати доручення. У відповіді може бути пояснення, якого доступу йому бракує. Перегляд квитанції не запускає завдання повторно.\n\nІсторія охоплює нові прямі доручення після оновлення служби взаємодії агентів. Старі записи, проєктні завдання та файли до неї не переносяться.\n",
-  "pub_date": "2026-12-19T17:40:08.172Z",
+  "version": "0.1.257",
+  "notes": "Novsky 0.1.257 для Windows\n\nЗміна моделі агента Claude у режимі компанії більше не завершується повідомленням «Не вдалося підтвердити відновлення агента», якщо корпоративний приймач агента стоїть на паузі через ліміт Claude. Перезапуск не знімає таку паузу, тому Novsky підтверджує зміну, коли агент працює з новою моделлю, а пауза лишилася тією самою.\n\nЯкщо після перезапуску пауза змінилася, з'явилася нова або режим компанії вимкнувся, Novsky, як і раніше, повертає попередні налаштування.\n",
+  "pub_date": "2026-12-19T23:56:15.073Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/kgnvsk/novsky-releases/releases/download/pilot-windows-v0.1.256/Novsky-0.1.256-windows-x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVST2ViMCtpZXdScmtWZTdnOEI0ZWpaR2ZmZ1JzSHZRZHJlTjFWeWhSTDVQRG4wRHFCMmZ2dDA1RnR3cGNMUDRuaExtUk5DUnl3ckZDS1lGbWRsNFY5azJ0OWkxb3ZlUFFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzAxOTYxCWZpbGU6Tm92c2t5LTAuMS4yNTYtd2luZG93cy14NjQtc2V0dXAuZXhlCitma2w1OWtSNTMxUm1ybkhzbkxtNTFCWXhmemN1Z3AwQWtpelFGaTc2bjcwMW0yNlBnY1pxR2V6Z3VYY0xUTld3NEs4VlNzUkhocjZ0TzRFSVl0ekRBPT0K"
+      "url": "https://github.com/kgnvsk/novsky-releases/releases/download/pilot-windows-v0.1.257/Novsky-0.1.257-windows-x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVST2ViMCtpZXdScm1YQng0RnV0eUJiS051RlkrcXAzcXlPd2VTMDVEU3U2aWZXNWtuWUp4akdKcm95Y29UQkRJYjhvYlF5TEFxVVh5UXZPbHpmUkdqQVhNalZDSi9Zc0EwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzI0NTAzCWZpbGU6Tm92c2t5LTAuMS4yNTctd2luZG93cy14NjQtc2V0dXAuZXhlClBaeHhHbzZOWXdvaURXR0Z0RThGdkV3dHJiMnM0M1FJdGJENkJqU21SQm80RHU5aUZVNjJ2Wno3aVZiNDU0WjhmSFBGc0lPaVM1NjdJQnJIMzBPdkF3PT0K"
     }
   }
 }
