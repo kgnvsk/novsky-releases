@@ -1,15 +1,15 @@
 {
-  "version": "0.1.253",
-  "notes": "Novsky 0.1.253 для macOS\n\n- Для активації Claude Premium та Individual потрібен ключ кита. Під час перевірки ліцензії Novsky більше не передає до магазину токен та ідентифікатор Telegram-бота чи відбиток SSH-ключа сервера. Бота можна замінити без повторної покупки.\n- Якщо Novsky не зможе підтвердити попередню активацію автоматично, він попросить ключ кита до зупинки агента. Спочатку онови Novsky, потім кит.\n- Виправили передавання доручень між агентами на Claude Code. Налаштовані зв’язки в оргструктурі зберігаються.\n- Зменшили навантаження на сервери з великою історією завдань. Сторінка Суперагента й віджет тепер показують статичний логотип, щоб зменшити навантаження на відеокарту.\n\nДля Mac із процесором Apple завантаж Novsky-0.1.253-arm64.dmg, для Mac із процесором Intel — Novsky-0.1.253-x64.dmg.\n",
-  "pub_date": "2026-12-17T23:44:00.565Z",
+  "version": "0.1.254",
+  "notes": "Novsky 0.1.254 для macOS\n\nКоли ти перевіряєш ключ кита для Claude, Novsky запитує в магазину назву кита, тип ключа й перелік доступних продуктів. Дані попередніх прив’язок до Telegram або сервера більше не з’являються в майстрі встановлення.\n\nЯкщо плануєш оновити кит Claude, спочатку онови сам Novsky.\n\nДля Mac з Apple Silicon завантаж Novsky-0.1.254-arm64.dmg. Для Mac з Intel обери Novsky-0.1.254-x64.dmg.\n",
+  "pub_date": "2026-12-19T14:35:13.131Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/kgnvsk/novsky-releases/releases/download/pilot-v0.1.253/Novsky-0.1.253-arm64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVST2ViMCtpZXdScnFaUFF4REVZQ3J1MEk0K0xiUG9Ydm4wM014UU1LNEpWWVNTdFROdHRNRUpIQlZJZ0lyM0swVGRyQ3Y0Q0M4UzBUcE1xK1NzMS9DNFpoaDBPb3J2emdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTUwOTY2CWZpbGU6Tm92c2t5LTAuMS4yNTMtYXJtNjQuYXBwLnRhci5negppdUQzTzRXaXlmM3kvZmVHVldCVHhjMUlISjJ3VzhWWXNCYmRDVWc1ZExJSzF1c2E4ak8rUnIraWNGd1ZMSW9ZTmFxeXhwMGJpYzFBNVk5VVMyTVZDdz09Cg=="
+      "url": "https://github.com/kgnvsk/novsky-releases/releases/download/pilot-v0.1.254/Novsky-0.1.254-arm64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVST2ViMCtpZXdScmx4SWxhekkxN0tRelJpSmVySTNqWUViR2dUZGtyRGVnL2JXQzF3QmszWkw4bjNicTdtTTlvOEcrTmIrZnVkdWdRTVNIOUJvYTQxRWoxd3VQZkd5YlFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjkwODQ3CWZpbGU6Tm92c2t5LTAuMS4yNTQtYXJtNjQuYXBwLnRhci5nego1K3JCQVdDQ2tRdU1IUkNSTG1jVUJxVVZCRTNHZHpPMmtBNTJYQjE2TWthOTRDZ3ZXSkJuT3hkTTc0QkhKZEFta0Zkek1tUEJ1NnZMMXI2SnNxMStDZz09Cg=="
     },
     "darwin-x86_64": {
-      "url": "https://github.com/kgnvsk/novsky-releases/releases/download/pilot-v0.1.253/Novsky-0.1.253-x64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVST2ViMCtpZXdScnRhUUN5QlZ2TldCd2VJQXduNFVzMzJ6dUUyYlVzajJBcmgveW1objJCMzhDOUxVLzVTOGNFQnpqd0FuVGdoSFF5a1paQ1lJQWFxK0NhOUNoZ0FRRGdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTUwOTY3CWZpbGU6Tm92c2t5LTAuMS4yNTMteDY0LmFwcC50YXIuZ3oKdjNObERvRDRya3FveHNyUzRmVkF3TVJVKzN5T1dCQjI5WHRuL2lPcDBYUnFaMFErSEdQVUUvL29QMFRrcmNCdk85eE1WTjJ6UnJPejdsWFFsQ3ZoQnc9PQo="
+      "url": "https://github.com/kgnvsk/novsky-releases/releases/download/pilot-v0.1.254/Novsky-0.1.254-x64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVST2ViMCtpZXdScnQ1UzJwSjZNdUpHWWduZlZ5OWhqUS9NYzBTTGZZeHNQMEZDbjBxckd6ekZhQUk4Q2taaXpQR3hQaDdteEZybmpIdWlSZk1iOTB6WHc0eU9rOUhBL3dZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjkwODQ4CWZpbGU6Tm92c2t5LTAuMS4yNTQteDY0LmFwcC50YXIuZ3oKR2Q1T2F4c3VoS3c1NjBFRGlHelE4N3o0Q25kb1VSSzdvd2diRGtOYnJKL1Fqa3dtWWxrNlFQcFdOSGM3T2ZpcE5JQ25Cdm9COGR2MkNRWlo4K1FWQVE9PQo="
     }
   }
 }
