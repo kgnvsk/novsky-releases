@@ -1,15 +1,15 @@
 {
-  "version": "0.1.255",
-  "notes": "Novsky 0.1.255 для macOS\n\nОновлення кита Claude тепер перевіряє модулі у фоні. Якщо особисті правки є в одному файлі, інші файли модуля можуть оновитися.\n\nУ «Флоті» видно, де потрібна увага. У картці агента й у результаті оновлення можна переглянути збережені правки, побачити конфлікти та скопіювати шляхи до файлів. Якщо перевірку не завершено, Novsky повідомить про це.\n\nСпочатку онови Novsky, потім запусти оновлення Premium або Premium Individual у картці агента.\n",
-  "pub_date": "2026-12-19T17:07:19.417Z",
+  "version": "0.1.256",
+  "notes": "Novsky 0.1.256 для macOS\n\nТепер агент Claude може перевірити пряме доручення свого керівника, якщо обидва агенти належать одному власнику. У квитанції видно час прийняття, запуску й завершення та відповідь виконавця. Довгі відповіді можна дочитати частинами.\n\nЗавершення роботи виконавця не гарантує, що він зміг виконати доручення. У відповіді може бути пояснення, якого доступу йому бракує. Перегляд квитанції не запускає завдання повторно.\n\nІсторія охоплює нові прямі доручення після оновлення служби взаємодії агентів. Старі записи, проєктні завдання та файли до неї не переносяться.\n",
+  "pub_date": "2026-12-19T17:35:41.954Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/kgnvsk/novsky-releases/releases/download/pilot-v0.1.255/Novsky-0.1.255-arm64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVST2ViMCtpZXdScnVvck9tYUttTE4rYUVNOXg0a1lSNk5Na05ZdWpXRHRpOUVXcnNYY2FNZ3h2MTlva3IvbXA4Szg0bDFhSkd1WnpqVWxLOWlsRE9mdUluZGhBM1VyaXdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Njk5NjIwCWZpbGU6Tm92c2t5LTAuMS4yNTUtYXJtNjQuYXBwLnRhci5negpFVHVLMk9oVUJ5aHhzRmNmSmRnK1BEMGFCazZReFpadEVsdVNFb2pwc2dJQjByYnBUcDE2L1Q1WEREQ0JRVzBpeUd3K2srT0Jzc0tqK2ZMVkpDUEVBQT09Cg=="
+      "url": "https://github.com/kgnvsk/novsky-releases/releases/download/pilot-v0.1.256/Novsky-0.1.256-arm64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVST2ViMCtpZXdScnZhUjM2RWUzWUxsdVhlbUJ5TnppdSsrM3M3RVZlbUs0WXI4SFM2QjZzUFZOeGsxWWtNMlRyQ3h4eGwvWFBUTTRqREVzMXAxWGxtSCsvTS95cnJHcGcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzAxNzA3CWZpbGU6Tm92c2t5LTAuMS4yNTYtYXJtNjQuYXBwLnRhci5negpvTXQ5d252K2QwbnJ2Z25rVFdYTktHTkVrQ3NsWS83VEkxeDNKSFBWMTlEUGtCTkVWM1cyVjVnejJRMkhmZzY5OExYNVlTTExla2t6c0hxaldlZCtDZz09Cg=="
     },
     "darwin-x86_64": {
-      "url": "https://github.com/kgnvsk/novsky-releases/releases/download/pilot-v0.1.255/Novsky-0.1.255-x64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVST2ViMCtpZXdScm5DWERSR2xnOHJ1aVdQNHljWm9FOUlrTVpZREhsZmFjajBKRXhvSzlCOENYRVBic1VDZit2dlBiTUhPUkRBOEd6VUI0NWp4Yk5JdFc4NlZ4MHB2d0E0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Njk5NjIxCWZpbGU6Tm92c2t5LTAuMS4yNTUteDY0LmFwcC50YXIuZ3oKeElmSnoxeTRaY2xtWWx0UU5HR3J1YS9QeDdrQVRCL3dRRE1IaUJiUzA3MmVTcnlXMkZyR2tyY0h1eXYyckg5WVk3bTVsVDNBQlR4cnBIQnBGS0syQXc9PQo="
+      "url": "https://github.com/kgnvsk/novsky-releases/releases/download/pilot-v0.1.256/Novsky-0.1.256-x64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVST2ViMCtpZXdScnJsTG95SUtoaCtIczljV08yTzFzR2dBUFdZRThuMjZJRVNGSGx5L0FTYURxRzJoaVJidlZXTnJFOGVyTlpmK3Q4WnVrSnJrQ21FWkhVcm0ydDhiK1FZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzAxNzA4CWZpbGU6Tm92c2t5LTAuMS4yNTYteDY0LmFwcC50YXIuZ3oKUFFFUFhJd0x4S1lyMUs4a0hwZWs5VUl3Uk50Sm1HblIxeGFYeUxGUW5GUzF0akx0MTJSQmdCcUttdE03Ni9tUGY1WHBiT2tPdml4SWZiN3Bsd1FLQkE9PQo="
     }
   }
 }
