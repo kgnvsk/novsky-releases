@@ -1,11 +1,11 @@
 {
-  "version": "0.1.254",
-  "notes": "Під час перевірки ключа для Claude Novsky запитує в магазину лише дані про кит і доступні продукти. Попередні привʼязки до Telegram-бота чи сервера в цю відповідь більше не потрапляють. Для активації та оновлення Claude магазин не отримує токен або ID бота чи відбиток SSH-ключа. Якщо в тебе давня версія, спочатку онови Novsky, потім кит.",
-  "pub_date": "2026-12-18T02:33:01.800Z",
+  "version": "0.1.255",
+  "notes": "Novsky 0.1.255 для Windows\n\nОновлення кита Claude тепер перевіряє модулі у фоні. Якщо особисті правки є в одному файлі, інші файли модуля можуть оновитися.\n\nУ «Флоті» видно, де потрібна увага. У картці агента й у результаті оновлення можна переглянути збережені правки, побачити конфлікти та скопіювати шляхи до файлів. Якщо перевірку не завершено, Novsky повідомить про це.\n\nСпочатку онови Novsky, потім запусти оновлення Premium або Premium Individual у картці агента.\n",
+  "pub_date": "2026-12-19T17:08:20.178Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/kgnvsk/novsky-releases/releases/download/pilot-windows-v0.1.254/Novsky-0.1.254-windows-x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVST2ViMCtpZXdScnA2dHVYMUlicUFwWWU2R0ljVzh4a0NVVFlUUkdQemxxR1YvT1lXUnh0bzdBbFlnMFlSZ25HM21pS28yTndtQVJuZEJ3ck1VTGlXMjRoUG9odWx6WVE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTYxMTE0CWZpbGU6Tm92c2t5LTAuMS4yNTQtd2luZG93cy14NjQtc2V0dXAuZXhlCjhNT09UaGZvbkpkeDlQaWVMYWxaWEJyNnpiM2ppeGVoMWhFU2ZTWG1XbkpNUW9ESHgxa3VjWmxDRmJrakZ0MHdIMG1wS0hWSDZRdW4zbzR6TGUyVERBPT0K"
+      "url": "https://github.com/kgnvsk/novsky-releases/releases/download/pilot-windows-v0.1.255/Novsky-0.1.255-windows-x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVST2ViMCtpZXdScm9QQ1RQRU53M1JyZTJqUDBIcUhXd1hpdjdFUTVJRk11dG94SFJXOGRHNFoyRWZiTjhURkd2L1kyMmpCbjJ4YlJZNGFsbkpTTU90akZDdmRxSzB0cUE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Njk5NzM5CWZpbGU6Tm92c2t5LTAuMS4yNTUtd2luZG93cy14NjQtc2V0dXAuZXhlCjFSKzlRS0ZwS3F4cWVpdTRuQlR4OWNCSjV5ejNybzdpK1ZsRDh1RFFtSFFHU0E2SG56THEycDZ2UUl6UDgxNUtlaWozemJZYi9QMENTNFlMTUZhRkRnPT0K"
     }
   }
 }
