@@ -1,11 +1,11 @@
 {
-  "version": "0.1.258",
-  "notes": "Novsky 0.1.258 для Windows\n\nВиправили перевірку інструментів Claude у розділі «Підключення». Novsky тепер розпізнає нові версії Premium та Individual і зберігає сумісність із попередніми випусками. Власні зміни файлів агента залишаються захищеними.\n",
-  "pub_date": "2026-12-20T02:01:16.993Z",
+  "version": "0.1.259",
+  "notes": "Novsky 0.1.259 для Windows\n\nВкладка «Завдання» агента більше не завмирає. Служба спостереження на сервері агента на кожному колі відкривала базу доручень і не закривала її. На тихому сервері за пів години вона вичерпувала ліміт відкритих файлів, і список завдань переставав оновлюватися, хоча сам агент працював і відповідав. Тепер кожне читання закривається одразу.\n\nПісля оновлення Novsky сам оновить службу спостереження на серверах агентів Claude. Самі агенти при цьому не перезапускаються.\n",
+  "pub_date": "2026-12-20T19:56:43.904Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/kgnvsk/novsky-releases/releases/download/pilot-windows-v0.1.258/Novsky-0.1.258-windows-x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVST2ViMCtpZXdScmh4a250RXpyM1FwQk03UG04MlRCQmJqQjFEbkp4QUp5YzVhbjNRZ2pTMXdGZmhGVGo1UkFIM2xaazZERDFJeEdRYWZsZmJvR0MxSkJwRGd5b2VLSEFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzMxOTc3CWZpbGU6Tm92c2t5LTAuMS4yNTgtd2luZG93cy14NjQtc2V0dXAuZXhlCkFpL0hSdENLK2JjMmhpUEt6dGNwSGVBVzZSejdrUTdEaDJIdVdldC9ZN3AvVUpWQU4rMGtkdm40UFNROVI1Tm0zb2pwTFdUMUdsTnlFWkQzd0FMcEFnPT0K"
+      "url": "https://github.com/kgnvsk/novsky-releases/releases/download/pilot-windows-v0.1.259/Novsky-0.1.259-windows-x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVST2ViMCtpZXdScnFKNDZiMmZTK0FxWmlsVWdSWHNGMVFtUjR5YWQwd3lIVm80Q1dRcGRpRzdpdDV0UWlWbWdQckNmVjN6a0xrZUU5RUM2MjdHL2NhV3lmakJ4SGR3c2dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Nzk2NTc0CWZpbGU6Tm92c2t5LTAuMS4yNTktd2luZG93cy14NjQtc2V0dXAuZXhlCjJzeTJwWXRVS1Y5T1dtTWNSMjNNM1ZTbXpyby9lUWJPZzJGb1d3YURibE50OTZxZjl0OGZqNWpmVXR0TmtQRWJTOW0xRy9Uc2MyQ3gydzlwYnc2RkN3PT0K"
     }
   }
 }
