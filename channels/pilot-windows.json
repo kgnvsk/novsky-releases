@@ -1,11 +1,11 @@
 {
-  "version": "0.1.260",
-  "notes": "Novsky 0.1.260 для Windows\n\nУ розділі «Підключення» тепер можна додати ключ OpenAI для актуального Claude Premium без повторної вимоги оновити щойно встановлений кит. Підтримку попередніх версій збережено.\n\nУ нових установках Claude Premium голосові повідомлення Telegram за замовчуванням розпізнає gpt-transcribe. Для встановлених агентів ця зміна надходить з оновленням кита.\n",
-  "pub_date": "2026-12-21T02:54:17.683Z",
+  "version": "0.1.261",
+  "notes": "Novsky 0.1.261 для Windows\n\nДля зміни власника агента Claude відкрий «Налаштування» → «Власник» → «Передати іншому власнику». Якщо передача зупинилась, Novsky поверне тебе до налаштувань, де можна перевірити поточного власника й повторити передачу.\n\n«Файл доступу до сервера» дає змогу керувати сервером з іншого комп’ютера. Власник агента при цьому не змінюється.\n\nВ оновлених Claude Premium та Individual прострочена спроба входу в Google більше не заважає передачі. Підключені особисті акаунти й надалі потрібно від’єднувати перед зміною власника. Встановлені агенти отримають цю перевірку з оновленням кита.\n",
+  "pub_date": "2026-12-21T15:39:05.951Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/kgnvsk/novsky-releases/releases/download/pilot-windows-v0.1.260/Novsky-0.1.260-windows-x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVST2ViMCtpZXdScnQzV09zWlBWZW9EZGFBQ29vVllueDduZmVPZkl1a2ZwM3V5dmtNNmdNM3RXNlNpbU5pbnAwT2FUcGVmV0EyRVNVeVgrajFQVnluQ2hCTFQ4V292R1FZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODIxNTY2CWZpbGU6Tm92c2t5LTAuMS4yNjAtd2luZG93cy14NjQtc2V0dXAuZXhlCmRNOHFqdjNBMzdjcGlNUERDU1lQcFlDZmRDN1lFS2k4Szc4SU5jU0FnNEFwWVFlbFZjaUpTQ0hZRSs4bzk4eDF4Ty84Qkkyc2pUSWEwVHZaWU0vQ0R3PT0K"
+      "url": "https://github.com/kgnvsk/novsky-releases/releases/download/pilot-windows-v0.1.261/Novsky-0.1.261-windows-x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVST2ViMCtpZXdScmdLcVZnNXU2ejRaUExqRGlmSVMyc2p1TDNMd3hDVGh6YTZxUVduZnVKa2pQYk9SdldvMFRRS0o3UG0reVR6cFNvZjRZelRFaEU0ZENCd3V5V0dwTVF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODY3NDY3CWZpbGU6Tm92c2t5LTAuMS4yNjEtd2luZG93cy14NjQtc2V0dXAuZXhlCkVDMXlrT0pjN1ZmdURvNXhiS3BVZXFtMDFUNks2enFra1RlVFBrOHZQTm44L3hkS096aXZWRWxzdzZRSFVGblVZZ2pqN2h3dDhRRFVOZ2JuTW1HWERnPT0K"
     }
   }
 }
