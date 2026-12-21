@@ -1,11 +1,11 @@
 {
-  "version": "0.1.259",
-  "notes": "Novsky 0.1.259 для Windows\n\nВкладка «Завдання» агента більше не завмирає. Служба спостереження на сервері агента на кожному колі відкривала базу доручень і не закривала її. На тихому сервері за пів години вона вичерпувала ліміт відкритих файлів, і список завдань переставав оновлюватися, хоча сам агент працював і відповідав. Тепер кожне читання закривається одразу.\n\nПісля оновлення Novsky сам оновить службу спостереження на серверах агентів Claude. Самі агенти при цьому не перезапускаються.\n",
-  "pub_date": "2026-12-20T19:56:43.904Z",
+  "version": "0.1.260",
+  "notes": "Novsky 0.1.260 для Windows\n\nУ розділі «Підключення» тепер можна додати ключ OpenAI для актуального Claude Premium без повторної вимоги оновити щойно встановлений кит. Підтримку попередніх версій збережено.\n\nУ нових установках Claude Premium голосові повідомлення Telegram за замовчуванням розпізнає gpt-transcribe. Для встановлених агентів ця зміна надходить з оновленням кита.\n",
+  "pub_date": "2026-12-21T02:54:17.683Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/kgnvsk/novsky-releases/releases/download/pilot-windows-v0.1.259/Novsky-0.1.259-windows-x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVST2ViMCtpZXdScnFKNDZiMmZTK0FxWmlsVWdSWHNGMVFtUjR5YWQwd3lIVm80Q1dRcGRpRzdpdDV0UWlWbWdQckNmVjN6a0xrZUU5RUM2MjdHL2NhV3lmakJ4SGR3c2dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Nzk2NTc0CWZpbGU6Tm92c2t5LTAuMS4yNTktd2luZG93cy14NjQtc2V0dXAuZXhlCjJzeTJwWXRVS1Y5T1dtTWNSMjNNM1ZTbXpyby9lUWJPZzJGb1d3YURibE50OTZxZjl0OGZqNWpmVXR0TmtQRWJTOW0xRy9Uc2MyQ3gydzlwYnc2RkN3PT0K"
+      "url": "https://github.com/kgnvsk/novsky-releases/releases/download/pilot-windows-v0.1.260/Novsky-0.1.260-windows-x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVST2ViMCtpZXdScnQzV09zWlBWZW9EZGFBQ29vVllueDduZmVPZkl1a2ZwM3V5dmtNNmdNM3RXNlNpbU5pbnAwT2FUcGVmV0EyRVNVeVgrajFQVnluQ2hCTFQ4V292R1FZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODIxNTY2CWZpbGU6Tm92c2t5LTAuMS4yNjAtd2luZG93cy14NjQtc2V0dXAuZXhlCmRNOHFqdjNBMzdjcGlNUERDU1lQcFlDZmRDN1lFS2k4Szc4SU5jU0FnNEFwWVFlbFZjaUpTQ0hZRSs4bzk4eDF4Ty84Qkkyc2pUSWEwVHZaWU0vQ0R3PT0K"
     }
   }
 }
