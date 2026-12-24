@@ -1,11 +1,11 @@
 {
-  "version": "0.1.262",
-  "notes": "Novsky 0.1.262\n\nДля агентів Claude Code звичайна перевірка стану більше не встановлює, не оновлює й не перезапускає серверні служби Novsky. Нічне завдання не запускає оновлення китів агентів.\n\nЯкщо служби потребують оновлення, у розділі спільної роботи можна обрати «Оновити служби на цьому сервері». Зміни стосуються всіх агентів на вибраному сервері й можуть коротко перезапустити служби.\n\nОнови Novsky на всіх комп’ютерах, які мають доступ до цього сервера. Старі версії застосунку можуть і далі автоматично оновлювати служби.\n",
-  "pub_date": "2026-12-23T01:15:44.860Z",
+  "version": "0.1.263",
+  "notes": "Novsky 0.1.263 для Windows\n\nВкладка «Завдання» показує спершу розмови. Список «Заплановано» тепер згорнутий: його видно за кнопкою «Показати», і він більше не займає місце листування. Раніше в агентів із десятками запланованих завдань останні повідомлення були лише за кнопкою «Показати ще».\n\nУ режимі компанії у вкладці є всі, з ким агент розмовляє сам, зокрема суперадміністратори. Раніше їхні запити рахувала лише статистика.\n\nЩоб нове побачили сервери, онови служби Novsky на кожному сервері: розділ спільної роботи, «Оновити служби на цьому сервері». Разом із ними прийде й виправлення з 0.1.259: служба спостереження більше не завмирає через пів години. Самі агенти при цьому не перезапускаються.\n",
+  "pub_date": "2026-12-24T02:11:17.478Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/kgnvsk/novsky-releases/releases/download/pilot-windows-v0.1.262/Novsky-0.1.262-windows-x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVST2ViMCtpZXdScnZlbitWdGxLakF3N3ZUZWtrNmhFVi8wTEhPd004YnpjK2R2ZUdoeFpKbituNEh0bFhoYXA2QldpWnBvM21qNTFiNjg5R1lvSnVOV2FkNXNGQjVabVFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTg4NDkzCWZpbGU6Tm92c2t5LTAuMS4yNjItd2luZG93cy14NjQtc2V0dXAuZXhlCjZta29OajhPdFNsWGYybDUzeUpIa1FUZldzaWE1WkdSdVlJeXZRRWd3ZExXM0NDTXhwWmFUOFE3bDZ4eUFNNklVc0gwbEdYUjFpVkN2NXppckU0aUJ3PT0K"
+      "url": "https://github.com/kgnvsk/novsky-releases/releases/download/pilot-windows-v0.1.263/Novsky-0.1.263-windows-x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVST2ViMCtpZXdScnVxRGVsOWN6MzVtN3g5d3M4dEgyYU1RNFZaWkF1M0l6d3dFMlNNZUhHUHVrTW5nZ0NqYUZ6aFB1czRPTXFZbmp4bkdZZHh3TmUrNjZ3Y1NzdXdnM1FZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDc4MjA5CWZpbGU6Tm92c2t5LTAuMS4yNjMtd2luZG93cy14NjQtc2V0dXAuZXhlCjg1RS9CY3lMRUk1SkJkTnBkaStmY2hNMUtJWVVGNnhYR2ZPM3BXenprMGpncjZwazJWTERSOGx1QnlhL0lvVi8rUFFta0sybFdsZGliMjVrNlZlM0NnPT0K"
     }
   }
 }
